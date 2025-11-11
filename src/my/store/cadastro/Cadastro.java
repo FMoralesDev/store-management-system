@@ -1,8 +1,8 @@
 package my.store.cadastro;
 
 public class Cadastro {
-    private String nome;
-    private int  saldo, id;
+     private String nome;
+     private int id;
 
 
     public Cadastro(String nome, int saldo, int id) {
@@ -11,4 +11,8 @@ public class Cadastro {
         this.id = id;
     }
 
+    public void exibirDados() {
+        System.out.println("Nome: " + this.nome);
+        System.out.println("ID: " + this.id);
+    }
 }
